@@ -1,0 +1,11 @@
+{
+  "name": "hackathon-application-reviewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "prepare-data": "node scripts/prepare-data.mjs",
+    "export-notes": "node scripts/export-notes.mjs"
+  }
+}

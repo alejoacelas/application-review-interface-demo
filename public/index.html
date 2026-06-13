@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Application Review</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-frame">
+      <header class="top-filter-bar" aria-label="Filters">
+        <form class="ai-filter-form top-filter-form" id="aiFilterForm">
+          <label class="ai-filter-label" for="aiPromptInput">AI Filter</label>
+          <div class="filter-input-row">
+            <textarea id="aiPromptInput" rows="2" autocomplete="off" placeholder="Type or dictate the filter you want to apply"></textarea>
+            <button id="runFilterButton" type="submit">Apply</button>
+            <span id="aiFilterStatus"></span>
+          </div>
+          <p class="microcopy">Cmd/Ctrl+Enter applies the filter. Long prompts are fine when the rule needs nuance.</p>
+        </form>
+        <div class="filter-top-controls">
+          <div class="filter-bar-main" id="filterChipRow"></div>
+          <div class="filter-mode" role="group" aria-label="Filter mode">
+            <button class="mode-button" id="andModeButton" type="button">AND</button>
+            <button class="mode-button" id="orModeButton" type="button">OR</button>
+          </div>
+          <p class="mode-help">AND requires every selected filter; OR accepts any selected filter.</p>
+        </div>
+        <div class="filter-prompt-popover" id="filterPromptPopover" hidden></div>
+      </header>
+
+    <main class="shell" aria-live="polite">
+      <aside class="rail" aria-label="Applications">
+        <div class="rail-header">
+          <div>
+            <p class="eyebrow">Queue</p>
+            <h1>Applications</h1>
+          </div>
+          <div class="counter" id="progressCounter">0 / 0</div>
+        </div>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" autocomplete="off" placeholder="Search name, city, track, notes">
+        </div>
+        <div class="list-meta">
+          <span id="filteredCount">0 visible</span>
+          <a href="/api/export/notes.csv" download="review-notes.csv">Export CSV</a>
+        </div>
+        <div class="filter-loading" id="filterLoading" hidden>
+          <span class="loading-spinner" aria-hidden="true"></span>
+          <span>
+            <strong id="filterLoadingTitle">Filtering</strong>
+            <span id="filterLoadingDetail">Preparing classifier...</span>
+          </span>
+        </div>
+        <nav class="app-list" id="appList" aria-label="Application list"></nav>
+      </aside>
+
+      <section class="review-panel" aria-label="Selected application">
+        <header class="review-header">
+          <div class="app-title">
+            <p class="eyebrow" id="submittedAt">Loading</p>
+            <h2 id="applicantName">Loading applications</h2>
+            <div class="contact-line" id="contactLine"></div>
+          </div>
+          <div class="toolbar">
+            <button class="icon-button" id="previousButton" type="button" title="Previous application" aria-label="Previous application">&lt;</button>
+            <button class="icon-button" id="nextButton" type="button" title="Next application" aria-label="Next application">&gt;</button>
+          </div>
+        </header>
+
+        <div class="tag-row" id="tagRow"></div>
+
+        <aside class="filter-evidence" id="filterEvidence" hidden></aside>
+
+        <article class="field-stack" id="fieldStack"></article>
+      </section>
+
+      <aside class="notes-panel" aria-label="Notes">
+        <div class="notes-header">
+          <div>
+            <p class="eyebrow">Private notes</p>
+            <h2>Evaluation</h2>
+            <p class="keyboard-hints">↑↓ navigate · F favorite · D discard · L LinkedIn · Enter notes/next</p>
+          </div>
+          <span class="save-state" id="saveState">Saved</span>
+        </div>
+        <textarea id="notesInput" spellcheck="true" placeholder="Write notes here. They save automatically."></textarea>
+      </aside>
+    </main>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

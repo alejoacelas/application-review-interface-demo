@@ -1,0 +1,342 @@
+{
+  "mode": "and",
+  "filters": [
+    {
+      "id": "sample-filter-linkedin",
+      "prompt": "Included the LinkedIn profile in the application",
+      "label": "With LinkedIn",
+      "classifierPrompt": "Classify match=true when the application includes a LinkedIn URL.",
+      "positiveDefinition": "Applicants who provided a LinkedIn profile link.",
+      "promptModel": "anthropic/claude-opus-4.8-fast",
+      "classifierModel": "anthropic/claude-opus-4.8",
+      "fastClassifierModel": "google/gemini-3.1-flash-lite",
+      "qualityClassifierModel": "anthropic/claude-opus-4.8",
+      "qualityStatus": "complete",
+      "qualityProcessed": 6,
+      "qualityTotal": 6,
+      "qualityCompletedAt": "2026-06-13T00:00:00.000Z",
+      "qualityError": null,
+      "usesExternalSearch": false,
+      "createdAt": "2026-06-13T00:00:00.000Z",
+      "enabled": false,
+      "complete": true,
+      "processed": 6,
+      "total": 6,
+      "error": null,
+      "results": {
+        "sample-001": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "https://www.linkedin.com/in/ana-torres-sample/"
+          ],
+          "rationale": "The application includes a LinkedIn profile link."
+        },
+        "sample-002": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-003": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "https://www.linkedin.com/in/laura-mendoza-sample/"
+          ],
+          "rationale": "The application includes a LinkedIn profile link."
+        },
+        "sample-004": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "https://www.linkedin.com/in/mateo-gomez-sample/"
+          ],
+          "rationale": "The application includes a LinkedIn profile link."
+        },
+        "sample-005": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-006": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "https://www.linkedin.com/in/diego-pardo-sample/"
+          ],
+          "rationale": "The application includes a LinkedIn profile link."
+        }
+      }
+    },
+    {
+      "id": "sample-filter-prestige",
+      "prompt": "Look for applicants with external credentials of reputation, such as selective universities, published research, or institutions that signal talent selection.",
+      "label": "External Prestige",
+      "classifierPrompt": "Classify match=true when the application mentions a selective university, published research, or another externally reputable credential.",
+      "positiveDefinition": "Applicants with public or institutional signals of selection, research, or reputation.",
+      "promptModel": "anthropic/claude-opus-4.8-fast",
+      "classifierModel": "anthropic/claude-opus-4.8",
+      "fastClassifierModel": "google/gemini-3.1-flash-lite",
+      "qualityClassifierModel": "anthropic/claude-opus-4.8",
+      "qualityStatus": "complete",
+      "qualityProcessed": 6,
+      "qualityTotal": 6,
+      "qualityCompletedAt": "2026-06-13T00:00:00.000Z",
+      "qualityError": null,
+      "usesExternalSearch": false,
+      "createdAt": "2026-06-13T00:00:00.000Z",
+      "enabled": false,
+      "complete": true,
+      "processed": 6,
+      "total": 6,
+      "error": null,
+      "results": {
+        "sample-001": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-002": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Universidad de los Andes"
+          ],
+          "rationale": "The applicant studies at Universidad de los Andes and works on technical ML projects."
+        },
+        "sample-003": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-004": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "I published a research article about model evaluation in multilingual contexts."
+          ],
+          "rationale": "The applicant published research and has a Scholar profile."
+        },
+        "sample-005": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Universidad de los Andes"
+          ],
+          "rationale": "The applicant studies law at Universidad de los Andes."
+        },
+        "sample-006": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        }
+      }
+    },
+    {
+      "id": "sample-filter-women",
+      "prompt": "Filter for girls and women",
+      "label": "Women",
+      "classifierPrompt": "Classify match=true when the first name or application text makes the applicant probably female. Use name inference when explicit pronouns are unavailable.",
+      "positiveDefinition": "Applicants who are probably women based on available names or text.",
+      "promptModel": "anthropic/claude-opus-4.8-fast",
+      "classifierModel": "anthropic/claude-opus-4.8",
+      "fastClassifierModel": "google/gemini-3.1-flash-lite",
+      "qualityClassifierModel": "anthropic/claude-opus-4.8",
+      "qualityStatus": "complete",
+      "qualityProcessed": 6,
+      "qualityTotal": 6,
+      "qualityCompletedAt": "2026-06-13T00:00:00.000Z",
+      "qualityError": null,
+      "usesExternalSearch": false,
+      "createdAt": "2026-06-13T00:00:00.000Z",
+      "enabled": false,
+      "complete": true,
+      "processed": 6,
+      "total": 6,
+      "error": null,
+      "results": {
+        "sample-001": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Ana"
+          ],
+          "rationale": "The first name Ana is commonly a woman’s name."
+        },
+        "sample-002": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-003": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Laura"
+          ],
+          "rationale": "The first name Laura is commonly a woman’s name."
+        },
+        "sample-004": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-005": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Sofia"
+          ],
+          "rationale": "The first name Sofia is commonly a woman’s name."
+        },
+        "sample-006": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        }
+      }
+    },
+    {
+      "id": "sample-filter-uniandes",
+      "prompt": "Look for people that study or studied in the past at Universidad de los Andes",
+      "label": "Uniandes",
+      "classifierPrompt": "Classify match=true when the application says the applicant studies or studied at Universidad de los Andes.",
+      "positiveDefinition": "Applicants with current or past Universidad de los Andes affiliation.",
+      "promptModel": "anthropic/claude-opus-4.8-fast",
+      "classifierModel": "anthropic/claude-opus-4.8",
+      "fastClassifierModel": "google/gemini-3.1-flash-lite",
+      "qualityClassifierModel": "anthropic/claude-opus-4.8",
+      "qualityStatus": "complete",
+      "qualityProcessed": 6,
+      "qualityTotal": 6,
+      "qualityCompletedAt": "2026-06-13T00:00:00.000Z",
+      "qualityError": null,
+      "usesExternalSearch": false,
+      "createdAt": "2026-06-13T00:00:00.000Z",
+      "enabled": false,
+      "complete": true,
+      "processed": 6,
+      "total": 6,
+      "error": null,
+      "results": {
+        "sample-001": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-002": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Universidad de los Andes"
+          ],
+          "rationale": "The applicant says they study software engineering at Universidad de los Andes."
+        },
+        "sample-003": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-004": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-005": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "Universidad de los Andes"
+          ],
+          "rationale": "The applicant says they study law at Universidad de los Andes."
+        },
+        "sample-006": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        }
+      }
+    },
+    {
+      "id": "sample-filter-ai",
+      "prompt": "Show applicants with direct AI or machine learning experience",
+      "label": "AI Experience",
+      "classifierPrompt": "Classify match=true when the application mentions direct experience building, evaluating, researching, or deploying AI or machine learning systems.",
+      "positiveDefinition": "Applicants with direct experience in AI, ML, model evaluation, AI security, or products that use AI.",
+      "promptModel": "anthropic/claude-opus-4.8-fast",
+      "classifierModel": "anthropic/claude-opus-4.8",
+      "fastClassifierModel": "google/gemini-3.1-flash-lite",
+      "qualityClassifierModel": "anthropic/claude-opus-4.8",
+      "qualityStatus": "complete",
+      "qualityProcessed": 6,
+      "qualityTotal": 6,
+      "qualityCompletedAt": "2026-06-13T00:00:00.000Z",
+      "qualityError": null,
+      "usesExternalSearch": false,
+      "createdAt": "2026-06-13T00:00:00.000Z",
+      "enabled": true,
+      "complete": true,
+      "processed": 6,
+      "total": 6,
+      "error": null,
+      "results": {
+        "sample-001": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "coordinating AI pilots for citizen services"
+          ],
+          "rationale": "The applicant coordinates AI pilots for citizen services."
+        },
+        "sample-002": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "machine learning projects for health"
+          ],
+          "rationale": "The applicant works on machine learning projects for health."
+        },
+        "sample-003": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-004": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "robustness evaluations for language models"
+          ],
+          "rationale": "The applicant researches evaluations and attacks against language models."
+        },
+        "sample-005": {
+          "matches": false,
+          "confidence": 75,
+          "evidenceQuotes": [],
+          "rationale": "The application does not satisfy this filter."
+        },
+        "sample-006": {
+          "matches": true,
+          "confidence": 88,
+          "evidenceQuotes": [
+            "startup using AI for customer support"
+          ],
+          "rationale": "The applicant works on product for a startup using AI."
+        }
+      }
+    }
+  ]
+}

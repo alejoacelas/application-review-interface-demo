@@ -1,0 +1,14 @@
+{
+  "sample-001": {
+    "note": "Strong governance example; check whether the prototype can be made concrete.",
+    "favorite": true,
+    "discarded": false,
+    "updatedAt": "2026-06-13T00:00:00.000Z"
+  },
+  "sample-003": {
+    "note": "Strong communication profile, less technical for this sample event.",
+    "favorite": false,
+    "discarded": true,
+    "updatedAt": "2026-06-13T00:00:00.000Z"
+  }
+}

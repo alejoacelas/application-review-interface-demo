@@ -1,0 +1,6 @@
+.DS_Store
+.env
+node_modules/
+.playwright-cli/
+data/exa-context.json
+data/review-notes-upload.csv
